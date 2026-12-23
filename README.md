@@ -71,7 +71,7 @@ A machine learning project designed to identify potentially fraudulent UPI trans
 
 **Technologies:** Python, Machine Learning, Pandas, NumPy.
 
-Repository: [View Project](YOUR_REPOSITORY_LINK)
+
 
 ### 2. Smart Helmet for Miner Safety
 
@@ -86,7 +86,6 @@ An IoT-based safety system designed to improve miner safety by monitoring enviro
 
 **Technologies:** ESP32/NodeMCU, Sensors, IoT, Embedded Systems.
 
-Repository: [View Project](YOUR_REPOSITORY_LINK)
 
 ### 3. CollegeCompare – College Comparison Platform
 
@@ -100,7 +99,7 @@ A web-based project designed to help students compare colleges and explore relev
 
 **Technologies:** HTML, CSS, JavaScript, Firebase.
 
-Repository: [View Project](YOUR_REPOSITORY_LINK)
+
 
 ---
 
