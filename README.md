@@ -99,6 +99,21 @@ A web-based project designed to help students compare colleges and explore relev
 
 **Technologies:** HTML, CSS, JavaScript, Firebase.
 
+### 4. OTT Content Aggregator API
+
+A Python-based API project designed to aggregate and organize content from different OTT platforms, helping users explore entertainment content through a unified interface.
+
+**Key Features**
+- API-based content aggregation.
+- Organized entertainment content.
+- Backend development using Python.
+- Structured API responses.
+- Integration with other application components.
+
+**Technologies:** Python, REST API.
+
+Repository: [View OTT Content Aggregator API](https://github.com/Iniyavarshne22/OTT-Content-Aggregator-API)
+
 
 
 ---
